@@ -1,0 +1,316 @@
+{
+  "exchanges": [
+    {
+      "img": "../static/img/exchanges/binance.svg",
+      "title": "Binance",
+      "link": "binance.com",
+      "url": "https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_BKV3E&utm_source=referral_entrance"
+    },
+	{
+      "img": "../static/img/exchanges/binancetr.png",
+      "title": "BinanceTR",
+      "link": "binance.tr",
+      "url": "https://www.binance.tr/"
+    },
+	{
+      "img": "../static/img/exchanges/bingx.png",
+      "title": "BingX",
+      "link": "bingx.com",
+      "url": "https://bingx.com/en/spot/XVGUSDT/"
+    },
+	{
+      "img": "../static/img/exchanges/htx.svg",
+      "title": "HTX",
+      "link": "htx.com",
+      "url": "https://htx.com/"
+    },
+	{
+      "img": "../static/img/exchanges/tokocrypto.png",
+      "title": "TokoCrypto",
+      "link": "tokocrypto.com/",
+      "url": "https://tokocrypto.com/"
+    },
+	{
+      "img": "../static/img/exchanges/mexc.png",
+      "title": "MEXC",
+      "link": "mexc.com/",
+      "url": "https://www.mexc.com/exchange/XVG_USDT"
+    },
+    {
+      "img": "../static/img/exchanges/hibt.svg",
+      "title": "HiBT",
+      "link": "hibt.com/",
+      "url": "https://www.hibt.com/trade/XVG-USDT"
+    },
+    {
+      "img": "../static/img/exchanges/digifinex.png",
+      "title": "DIGIFINEX",
+      "link": "digifinex.com/",
+      "url": "https://www.digifinex.com/en-ww/trade/USDT/XVG?tradeKind=spot"
+    },
+    {
+      "img": "../static/img/exchanges/koinbay.png",
+      "title": "KoinBay",
+      "link": "koinbay.com/",
+      "url": "https://www.koinbay.com/en_US/trade/"
+    },
+    {
+      "img": "../static/img/exchanges/nonkyc.jpg",
+      "title": "Non-KYC",
+      "link": "hnonkyc.io/",
+      "url": "https://nonkyc.io/market/XVG_USDT"
+    },
+    {
+      "img": "../static/img/exchanges/bungee.png",
+      "title": "Bungee.Exchange",
+      "link": "bungee.exchange/",
+      "url": "https://bungee.exchange"
+    },
+    {
+      "img": "../static/img/exchanges/baltex.png",
+      "title": "Baltex",
+      "link": "baltex.io/",
+      "url": "https://baltex.io/"
+    },
+    {
+      "img": "../static/img/exchanges/bitexlive.svg",
+      "title": "BITEX LIVE",
+      "link": "bitexlive.com/",
+      "url": "https://bitexlive.com/exchange/USDT-XVG"
+    },
+    {
+      "img": "../static/img/exchanges/coindcx.svg",
+      "title": "CoinDCX",
+      "link": "coindcx.com/",
+      "url": "https://coindcx.com/trade/XVGUSDT"
+    },
+    {
+      "img": "../static/img/exchanges/goonus.svg",
+      "title": "Onus",
+      "link": "onus.io/",
+      "url": "https://goonus.io/en/markets/xvg_usd"
+    },
+    {
+      "img": "../static/img/exchanges/fmfw.svg",
+      "title": "FMFW",
+      "link": "fmfw.io/",
+      "url": "https://fmfw.io/xvg-to-usdt"
+    },
+    {
+      "img": "../static/img/exchanges/coinex.svg",
+      "title": "CoinEx",
+      "link": "coinex.com/",
+      "url": "https://www.coinex.com/"
+    },
+	{
+      "img": "../static/img/exchanges/giottus.svg",
+      "title": "giottus",
+      "link": "giottus.com/",
+      "url": "https://www.giottus.com/tradeview/XVG-INR"
+    },
+    {
+      "img": "../static/img/exchanges/swapswop.png",
+      "title": "SwapSwop",
+      "link": "swapswop.io",
+      "url": "https://swapswop.io"
+    },
+    {
+      "img": "../static/img/exchanges/bitkan.png",
+      "title": "BitKan",
+      "link": "bitkan.com",
+      "url": "https://bitkan.com/trade/XVG-USDT"
+    },
+    {
+      "img": "../static/img/exchanges/biconomy.png",
+      "title": "Biconomy",
+      "link": "www.biconomy.com/",
+      "url": "https://www.biconomy.com/"
+    },
+    {
+      "img": "../static/img/exchanges/tapbit.png",
+      "title": "TapBit",
+      "link": "tapbit.com",
+      "url": "https://www.tapbit.com/spot/exchange/XVG_USDT"
+    },
+	{
+      "img": "../static/img/exchanges/btcc.svg",
+      "title": "BTCC",
+      "link": "btcc.com",
+      "url": "https://www.btcc.com/en-US/trade/perpetual/XVGUSDT"
+    },
+    {
+      "img": "../static/img/exchanges/changenow.png",
+      "title": "ChangeNOW",
+      "link": "ChangeNOW.io",
+      "url": "https://changenow.app.link/referral?link_id=bf5581b6c11c2b"
+    },
+    {
+      "img": "../static/img/exchanges/exchangio_logo.svg",
+      "title": "Exchangio",
+      "link": "Exchang.io",
+      "url": "https://exchang.io/coins/exchange-xvg"
+    },
+    {
+      "img": "../static/img/exchanges/stealthex.png",
+      "title": "StealthEX",
+      "link": "stealthex.io",
+      "url": "https://stealthex.io/?ref=Q0knMA2BpI"
+    },
+    {
+      "img": "../static/img/exchanges/bitturk.png",
+      "title": "BitTurk",
+      "link": "bitturk.com",
+      "url": "https://bitturk.com/verge-xvgtry"
+    },
+    {
+      "img": "../static/img/exchanges/southxchange.png",
+      "title": "SouthXchange",
+      "link": "southxchange.com",
+      "url": "https://www.southxchange.com/Market/Book/XVG/BTC"
+    },
+    {
+      "img": "../static/img/exchanges/godex.png",
+      "title": "Godex",
+      "link": "godex.io",
+      "url": "https://godex.io/?aff_id=VCtM8ToUjSCTNAO4&utm_source=affiliate&utm_medium=Verge%20Website&utm_campaign=VCtM8ToUjSCTNAO4"
+    },
+    {
+      "img": "../static/img/exchanges/coinspot.png",
+      "title": "CoinSpot",
+      "link": "coinspot.com.au",
+      "url": "https://www.coinspot.com.au?affiliate=ERVY3A"
+    },
+    {
+      "img": "../static/img/exchanges/changelly.png",
+      "title": "Changelly",
+      "link": "changelly.com",
+      "url": "https://changelly.com/?from=eth&to=xvg&amount=0.1&ref_id=Td4Sp7nLGUw08bL9"
+    },
+    {
+      "img": "../static/img/exchanges/bitbns.png",
+      "title": "Bitbns",
+      "link": "bitbns.com",
+      "url": "https://bitbns.com/"
+    },
+    {
+      "img": "../static/img/exchanges/bitvavo.png",
+      "title": "Bitvavo",
+      "link": "bitvavo.com",
+      "url": "https://bitvavo.com/en/verge"
+    },
+    {
+      "img": "../static/img/exchanges/simpleswap.png",
+      "title": "SimpleSwap",
+      "link": "simpleswap.io",
+      "url": "https://simpleswap.io/?ref=05106898478e"
+    },
+    {
+      "img": "../static/img/exchanges/hitbtc.png",
+      "title": "HitBTC",
+      "link": "hitbtc.com",
+      "url": "https://hitbtc.com/XVG-to-BTC"
+    },
+    {
+      "img": "../static/img/exchanges/changeangel.png",
+      "title": "ChangeAngel",
+      "link": "changeangel.io",
+      "url": "https://changeangel.io/"
+    },
+	{
+      "img": "../static/img/exchanges/weex.svg",
+      "title": "WEEX",
+      "link": "weex.com",
+      "url": "https://www.weex.com/trade/XVG-USDT"
+    },
+    {
+      "img": "../static/img/exchanges/swapzone.png",
+      "title": "Swapzone",
+      "link": "swapzone.io",
+      "url": "https://swapzone.io/?refId=Cv75adA41W"
+    },
+    {
+      "img": "../static/img/exchanges/swapspace.png",
+      "title": "SwapSpace",
+      "link": "swapspace.co",
+      "url": "https://swapspace.co?ref=aaed5b984f9d734d0c446172"
+    },
+    {
+      "img": "../static/img/vendors/latest/nowpayments.png",
+      "title": "NOWPayments",
+      "link": "nowpayments.io",
+      "url": "https://account.nowpayments.io/create-account/?link_id=4058122108"
+    },
+    {
+      "img": "../static/img/exchanges/mandala.png",
+      "title": "Mandala Exchange",
+      "link": "mandala.exchange",
+      "url": "https://trade.mandala.exchange/"
+    },
+    {
+      "img": "../static/img/exchanges/guardarian.png",
+      "title": "Guardarian",
+      "link": "guardarian.com",
+      "url": "https://guardarian.com"
+    },
+    {
+      "img": "../static/img/exchanges/Easybit-Logotype.jpg",
+      "title": "EasyBit",
+      "link": "easybit.com",
+      "url": "https://easybit.com/"
+    },
+    {
+      "img": "../static/img/exchanges/komodo-sign_black.png",
+      "title": "Komodo DEX",
+      "link": "komodoplatform.com",
+      "url": "https://komodoplatform.com/en/"
+    },
+    {
+      "img": "../static/img/exchanges/secureshift.png",
+      "title": "SecureShift",
+      "link": "secureshift.io",
+      "url": "https://secureshift.io/"
+    },
+    {
+      "img": "../static/img/exchanges/chainswap.png",
+      "title": "ChainSwap",
+      "link": "chainswap.io",
+      "url": "https://chainswap.io/"
+    },
+	  {
+      "img": "../static/img/exchanges/bydfi.png",
+      "title": "BYDFi",
+      "link": "bydfi.com",
+      "url": "https://www.bydfi.com/en/spot/xvg_usdt"
+    },
+    {
+      "img": "../static/img/exchanges/letsexchange.png",
+      "title": "LetsExchange",
+      "link": "letsexchange.io",
+      "url": "https://letsexchange.io/?ref_id=Jdb3LIXQ7clX8Wpt"
+    },
+    {
+      "img": "../static/img/exchanges/coinoswap.svg",
+      "title": "CoinoSwap",
+      "link": "coinoswap.com",
+      "url": "https://www.coinoswap.com/"
+    },
+	  {
+      "img": "../static/img/exchanges/eidex.png",
+      "title": "EIDEX",
+      "link": "eidex.io",
+      "url": "https://eidex.io/screener"
+    },
+    {
+      "img": "../static/img/exchanges/flashift.png",
+      "title": "Flashift",
+      "link": "flashift.app",
+      "url": "https://flashift.app/"
+    },
+    {
+      "img": "../static/img/exchanges/noveraswap.png",
+      "title": "NoveraSwap",
+      "link": "noveraswap.com",
+      "url": "https://noveraswap.com/"
+    }
+  ]
+}

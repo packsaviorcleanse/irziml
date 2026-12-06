@@ -1,0 +1,11 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+@use '../shared' as *;
+
+.reason {
+  &--inner {
+    padding: 0 1.5rem;
+    position: relative;
+    text-align: left;
+    z-index: 1;
+  }
+}

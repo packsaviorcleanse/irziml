@@ -1,0 +1,35 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# build output
+dist
+.next
+out/
+docs/*
+!docs/.nojekyll
+!docs/CNAME
+
+# dependencies
+node_modules
+deploy_key
+
+# lockfiles
+# (don't ignore when ready for production)
+
+# logs
+*.log
+
+# coverage
+.nyc_output
+
+# test output
+test/**/out
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+playwright-report/
+test-results/
+.preview/
+locales/**/*.missing.json
+
+# IDE specific
+.vscode/
+/.idea/

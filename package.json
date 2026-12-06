@@ -1,0 +1,46 @@
+{
+  "name": "vergecurrency.com",
+  "version": "2.0.0",
+  "private": true,
+  "description": "The official Verge Currency website. Community built. Open source.",
+  "scripts": {
+    "predev": "node scripts/prepare-assets.mjs",
+    "prebuild": "node scripts/prepare-assets.mjs",
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build && node scripts/build-static-pages.mjs",
+    "start": "node scripts/serve.mjs",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check": "npm run typecheck && node --test tests/content.test.mjs tests/readme.test.mjs",
+    "test": "playwright test",
+    "audit": "npm audit --audit-level=high",
+    "lint": "biome check app components lib tests scripts",
+    "readme:tables": "node scripts/build-readme-tables.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "i18next": "27.2.11",
+    "katex": "0.19.1",
+    "lucide-react": "1.89.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-i18next": "18.0.3",
+    "sanitize-html": "2.18.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "1.65.2",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/sanitize-html": "2.16.2",
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vergecurrency/vergecurrency.com.git"
+  },
+  "license": "MIT"
+}

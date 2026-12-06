@@ -1,0 +1,17 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+@use '../shared' as *;
+
+// scss-lint:disable SelectorFormat ColorVariable
+
+._markdown_ {
+  &,
+  p,
+  li,
+  h2,
+  h3,
+  h4 {
+    // Beat specificity issues like this
+
+    color: #333;
+  }
+}
